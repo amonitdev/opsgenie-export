@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": "6250e423-fd5e-451c-8573-a20c61fb9872",
+    "name": "Test Notification Rule",
+    "actionType": "schedule-start",
+    "notificationTime": [
+      "1-hour-ago"
+    ],
+    "order": 1,
+    "timeRestriction": {
+      "type": "time-of-day",
+      "restriction": {
+        "startHour": 3,
+        "endHour": 5,
+        "startMin": 15,
+        "endMin": 30
+      }
+    },
+    "steps": [],
+    "schedules": [
+      {
+        "id": "af072e63-5925-4609-b7de-d983ad8ce9c1",
+        "type": "schedule",
+        "name": "test_schedule"
+      }
+    ],
+    "enabled": true
+  },
+  "took": 0.14,
+  "requestId": "a1f871a0-65e0-4a60-81ed-a5102a94617b"
+}

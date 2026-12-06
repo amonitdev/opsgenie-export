@@ -1,0 +1,32 @@
+{
+  "data": {
+    "id": "a30alp45-65bf-422f-9d41-67b10a67282a",
+    "name": "TeamName",
+    "description": "Team Description",
+    "members": [
+      {
+        "user": {
+          "id": "a9514028-2bca-4510-a51f-4b65f2c33alp",
+          "username": "user@opsgenie.com"
+        },
+        "role": "admin"
+      },
+      {
+        "user": {
+          "id": "00564944-b42f-4b95-a882-ee9a5aalp9bb",
+          "username": "user2@opsgenie.com"
+        },
+        "role": "user"
+      },
+      {
+        "user": {
+          "id": "1f281991-bca3-4ae2-bdea-b02e94dalp53",
+          "username": "user3@opsgenie.com"
+        },
+        "role": "user"
+      }
+    ]
+  },
+  "took": 0.021,
+  "requestId": "36d5c8c5-alpf-47b2-9964-9fd435e5e306"
+}

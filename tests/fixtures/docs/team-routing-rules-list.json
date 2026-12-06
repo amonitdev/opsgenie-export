@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "id": "27alpc95-8982-435c-b91d-bebe4f833b50",
+      "name": "RoutingRuleName",
+      "isDefault": false,
+      "order": 0,
+      "criteria": {
+        "type": "match-any-condition",
+        "conditions": [
+          {
+            "field": "message",
+            "not": false,
+            "operation": "contains",
+            "expectedValue": "expected1",
+            "order": 0
+          },
+          {
+            "field": "alias",
+            "not": true,
+            "operation": "starts-with",
+            "expectedValue": "expected2",
+            "order": 0
+          },
+          {
+            "field": "extra-properties",
+            "key": "expectedKey",
+            "not": true,
+            "operation": "starts-with",
+            "expectedValue": "expected3",
+            "order": 0
+          }
+        ]
+      },
+      "timezone": "America/Los_Angeles",
+      "timeRestriction": {
+        "type": "weekday-and-time-of-day",
+        "restrictions": [
+          {
+            "startDay": "monday",
+            "endDay": "tuesday",
+            "startHour": 8,
+            "endHour": 18,
+            "startMin": 0,
+            "endMin": 30
+          },
+          {
+            "startDay": "wednesday",
+            "endDay": "thursday",
+            "startHour": 8,
+            "endHour": 18,
+            "startMin": 0,
+            "endMin": 30
+          }
+        ]
+      },
+      "notify": {
+        "type": "schedule",
+        "id": "d875e654-9b4e-4219-a803-0c2693alp8de",
+        "name": "ScheduleName"
+      }
+    },
+    {
+      "id": "727alpd0-9e15-4b96-97f9-096fbb403c0d",
+      "name": "",
+      "isDefault": false,
+      "order": 1,
+      "criteria": {
+        "type": "match-all"
+      },
+      "timezone": "America/Los_Angeles",
+      "notify": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "420c1489-1d9b-430c-8025-115alp95d0ea",
+      "name": "Default Routing Rule",
+      "isDefault": true,
+      "order": 2,
+      "criteria": {
+        "type": "match-all"
+      },
+      "timezone": "America/Los_Angeles",
+      "notify": {
+        "type": "escalation",
+        "id": "8b8debbc-e1a4-4ac2-a27b-7bc2f6alpc06",
+        "name": "TeamName_escalation"
+      }
+    }
+  ],
+  "took": 1.424,
+  "requestId": "f6alp3f0-40bc-4c51-a824-59938591b835"
+}

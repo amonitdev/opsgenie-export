@@ -1,0 +1,55 @@
+{
+  "data": [
+    {
+      "id": "af0bf74f-dd6f-469d-a2e2-e69d1f474c6a",
+      "name": "New Alert",
+      "actionType": "create-alert",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "487622ab-b4bc-4aed-a043-640ffeb52393",
+      "name": "Acknowledged Alert",
+      "actionType": "acknowledged-alert",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "610d9217-5557-4773-977b-e556639f36e6",
+      "name": "Closed Alert",
+      "actionType": "closed-alert",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "34622362-2cb0-4bb5-b4f6-329aded25801",
+      "name": "Schedule Start",
+      "actionType": "schedule-start",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "ae4bba81-fc97-4a39-a191-f6de0077d9be",
+      "name": "Assigned Alert",
+      "actionType": "assigned-alert",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "904b3711-04df-453b-83d5-b432e44b94ec",
+      "name": "Add Note",
+      "actionType": "add-note",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "7f395466-25a6-4e07-9e57-99e6d0d8e44c",
+      "name": "Incoming Call Routing",
+      "actionType": "incoming-call-routing",
+      "order": 8,
+      "enabled": true
+    }
+  ],
+  "took": 0.117,
+  "requestId": "05c9f1a3-611b-4741-8615-fd9e237539d4"
+}

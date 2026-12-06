@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opsgenie-export"
+version = "0.1.0"
+description = "Export an Opsgenie account's users, teams, schedules, escalations, integrations and heartbeats to readable YAML or JSON before Opsgenie shuts down."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=5.4"]
+keywords = ["opsgenie", "export", "backup", "migration", "on-call", "incident-management"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+opsgenie-export = "opsgenie_export.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
