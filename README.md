@@ -53,11 +53,11 @@ opsgenie-export -q
 | `--format yaml\|json` | default: from the file extension |
 | `--skip PART` | leave out `notification-rules`, `routing-rules`, `integrations` or `heartbeats`; repeatable |
 | `--api-key-file PATH` | read the key from a file |
+| `--force` | overwrite an existing output file |
+| `-q, --quiet` | no progress messages |
 
 There is deliberately no option that takes the key itself: it would end up in your shell history and in the
 process list.
-| `--force` | overwrite an existing output file |
-| `-q, --quiet` | no progress messages |
 
 Exit codes: `0` a complete export was written, `2` an export was written but something could not be read
 (listed under `export.warnings` in the file), `1` nothing was written.
